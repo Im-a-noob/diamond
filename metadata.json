@@ -1,0 +1,6 @@
+{
+  "name": "Prismatica 018 — Crystal Pendulum & Caustics Engine",
+  "description": "Thư viện WebGL2/Three.js, bản phân tích kiến trúc mã nguồn và studio tương tác thời gian thực tái tạo hiệu ứng con lắc pha lê tán sắc quang học & caustics từ Codevember 018.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

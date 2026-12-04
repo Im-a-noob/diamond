@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bone: #ebe5da;
+    --bone-hi: #f5f1ea;
+    --ink: #1c1a17;
+    --muted: #6b645a;
+    --rule: rgba(28, 26, 23, 0.16);
+    --accent: #5b4fb8;
+  }
+
+  body {
+    font-family: var(--font-sans), system-ui, sans-serif;
+    background: radial-gradient(120% 90% at 50% 38%, #f5f1ea, #ebe5da 70%) fixed;
+    color: #1c1a17;
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display), Georgia, serif;
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono), ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
